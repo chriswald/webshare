@@ -1,0 +1,7 @@
+services:
+  webshare:
+    image: chriswald/webshare:latest
+    container_name: webshare
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
